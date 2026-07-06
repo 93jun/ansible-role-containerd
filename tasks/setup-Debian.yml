@@ -6,7 +6,7 @@
     state: present
 
 - name: Add Docker repository.
-  deb822_repository:
+  ansible.builtin.deb822_repository:
     name: docker
     types: deb
     uris: "{{ docker_apt_repository }}"
